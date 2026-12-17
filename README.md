@@ -59,7 +59,7 @@ Input (8) → Linear(128) → ReLU → Linear(128) → ReLU → Output (4 Q-valu
 Training over **600 episodes** on CPU:
 
 | Episode | Avg Reward (100 ep) | Status                      |
-|---------|--- -----------------|-----------------------------|
+|---------|---------------------|-----------------------------|
 | 0       | -108                | Crashes every time          |
 | 200     | -59                 | Starting to stabilize       |
 | 300     | +35                 | First positive reward       |
