@@ -90,6 +90,15 @@ Training over **600 episodes** on CPU:
 
 ---
 
+## Limitations
+
+- Training was conducted on a limited number of episodes (600).
+- Performance may vary depending on random initialization and environment conditions.
+- The agent has not been extensively evaluated across multiple independent runs.
+- The average training reward remained slightly below the target threshold.
+
+---
+
 ## Project Structure
 
 ```
